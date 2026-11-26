@@ -1,0 +1,22 @@
+{
+  "name": "data-validation-checker",
+  "version": "1.0.0",
+  "description": "Command-line tool that checks CSV records against validation rules and produces a QA report.",
+  "main": "src/index.js",
+  "bin": {
+    "dataqa": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/validator.test.js"
+  },
+  "keywords": [
+    "csv",
+    "data-validation",
+    "quality-assurance",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": ["id", "name", "email"],
+  "unique": ["id", "email"],
+  "patterns": {
+    "email": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$"
+  },
+  "allowed": {
+    "status": ["Active", "Inactive"]
+  },
+  "ranges": {
+    "age": { "min": 18, "max": 100 }
+  }
+}

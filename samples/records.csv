@@ -1,0 +1,6 @@
+id,name,email,status,age,country
+1,Ana Reyes,ana.reyes@example.com,Active,34,Philippines
+2,"Dela Cruz, Juan",juan.delacruz@example.com,Active,28,Philippines
+3,Maria Santos,maria.santos@example,Pending,17,Philippines
+4,Jose Garcia,ana.reyes@example.com,Inactive,45,Philippines
+5,,lorna.bautista@example.com,Active,abc,Philippines
